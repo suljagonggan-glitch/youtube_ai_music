@@ -17,7 +17,7 @@ import { LoadingSpinner } from "../components/LoadingSpinner";
 import { UploadIcon, CloseIcon } from "../components/icons";
 import type { CustomizationCategory } from "../types";
 import RelatedServices from "../components/RelatedServices";
-import ContentAd from "../components/ContentAd";
+
 
 interface ThumbnailPageProps {
   apiKey: string;
@@ -890,9 +890,6 @@ const ThumbnailPage: React.FC<ThumbnailPageProps> = ({ apiKey }) => {
           </div>
         </section>
 
-        {/* 광고 1: 목차 다음 */}
-        <ContentAd />
-
         {/* 섹션 2: 세부주제 */}
         <section className="bg-gradient-to-br from-blue-900/40 via-indigo-900/40 to-purple-900/40 rounded-xl p-6 border border-blue-500/30 shadow-lg">
           <h2 className="text-2xl font-bold mb-2 bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">
@@ -928,9 +925,6 @@ const ThumbnailPage: React.FC<ThumbnailPageProps> = ({ apiKey }) => {
             </div>
           )}
         </section>
-
-        {/* 광고 2: 세부주제 다음 */}
-        <ContentAd />
 
         {/* 섹션 3: 가사 입력 */}
         <section className="bg-gradient-to-br from-emerald-900/40 via-teal-900/40 to-cyan-900/40 rounded-xl p-6 border border-emerald-500/30 shadow-lg">
@@ -1217,9 +1211,6 @@ const ThumbnailPage: React.FC<ThumbnailPageProps> = ({ apiKey }) => {
             </div>
           )}
         </section>
-
-        {/* 광고 3: 이미지 생성 섹션 다음 */}
-        <ContentAd />
       </main>
 
       {/* 구분선 */}

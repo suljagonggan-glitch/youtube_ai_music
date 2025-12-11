@@ -7,7 +7,7 @@ import StepTheme from "../components/StepTheme";
 import StepGenerating from "../components/StepGenerating";
 import StepResult from "../components/StepResult";
 import RelatedServices from "../components/RelatedServices";
-import ContentAd from "../components/ContentAd";
+
 
 interface MainPageProps {
   apiKey: string;
@@ -120,9 +120,6 @@ const MainPage: React.FC<MainPageProps> = ({ apiKey }) => {
         <StepGenre onGenreSelect={handleGenreSelect} genres={INITIAL_GENRES} />
       </div>
 
-      {/* 광고 */}
-      <ContentAd />
-
       {/* 2단계: 제목 선택 */}
       <div className="scroll-mt-20" id="title-section">
         {selections.genre ? (
@@ -156,9 +153,6 @@ const MainPage: React.FC<MainPageProps> = ({ apiKey }) => {
           </div>
         )}
       </div>
-
-      {/* 광고 */}
-      <ContentAd />
 
       {/* 3단계: 주제 선택 */}
       <div className="scroll-mt-20" id="theme-section">
@@ -198,9 +192,6 @@ const MainPage: React.FC<MainPageProps> = ({ apiKey }) => {
           </div>
         )}
       </div>
-
-      {/* 광고 */}
-      <ContentAd />
 
       {/* 4단계: 가사 생성 */}
       <div className="scroll-mt-20" id="generating-section">
@@ -269,9 +260,6 @@ const MainPage: React.FC<MainPageProps> = ({ apiKey }) => {
           </div>
         )}
       </div>
-
-      {/* 광고 4: 결과 다음 */}
-      <ContentAd />
 
       {/* 구분선 */}
       <div className="my-16 border-t-2 border-zinc-800"></div>
